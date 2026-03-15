@@ -1,0 +1,6 @@
+@AuthService.Impl_HostAddress = http://localhost:5015
+
+GET {{AuthService.Impl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BCC3FD8-DC6F-43F4-8418-A76DDB0738E6}|DocumentService.Test\\DocumentService.Test.csproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\documentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BCC3FD8-DC6F-43F4-8418-A76DDB0738E6}|DocumentService.Test\\DocumentService.Test.csproj|solutionrelative:documentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A52EFAA1-1687-4CA5-9572-954354F3EF4E}|PaymentService.Test\\PaymentService.Test.csproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\paymentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A52EFAA1-1687-4CA5-9572-954354F3EF4E}|PaymentService.Test\\PaymentService.Test.csproj|solutionrelative:paymentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EABE1A2-B7E0-48DB-A517-2978CA5CF64B}|PolicySearchService.Test\\PolicySearchService.Test.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\policysearchservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7EABE1A2-B7E0-48DB-A517-2978CA5CF64B}|PolicySearchService.Test\\PolicySearchService.Test.vbproj|solutionrelative:policysearchservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{673192E4-C144-49A3-B464-286ABA389302}|PolicyService.Test\\PolicyService.Test.csproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\policyservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{673192E4-C144-49A3-B464-286ABA389302}|PolicyService.Test\\PolicyService.Test.csproj|solutionrelative:policyservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB7A9FC3-EDCA-497C-BA22-96EF51204770}|PricingService.Test\\PricingService.Test.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\pricingservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB7A9FC3-EDCA-497C-BA22-96EF51204770}|PricingService.Test\\PricingService.Test.vbproj|solutionrelative:pricingservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E5375FD-5F3A-481E-BCA6-F5803C03F0F6}|ChatService.Test\\ChatService.Test.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\chatservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5E5375FD-5F3A-481E-BCA6-F5803C03F0F6}|ChatService.Test\\ChatService.Test.vbproj|solutionrelative:chatservice.test\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78443109-44CB-4B05-B6A8-3575F9793668}|AuthService.Test\\AuthService.Test.csproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\authservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78443109-44CB-4B05-B6A8-3575F9793668}|AuthService.Test\\AuthService.Test.csproj|solutionrelative:authservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37F13601-3311-4DAB-96BC-0524C7DAAB95}|DocumentService.Api\\DocumentService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\documentservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{37F13601-3311-4DAB-96BC-0524C7DAAB95}|DocumentService.Api\\DocumentService.Api.vbproj|solutionrelative:documentservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A44330FD-B768-4F55-B917-7E0A488F5BAB}|PaymentService.Api\\PaymentService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\paymentservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{A44330FD-B768-4F55-B917-7E0A488F5BAB}|PaymentService.Api\\PaymentService.Api.vbproj|solutionrelative:paymentservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7858E8-97D5-4DB4-9407-7E407E21CF2D}|PolicySearchService.Api\\PolicySearchService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\policysearchservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6F7858E8-97D5-4DB4-9407-7E407E21CF2D}|PolicySearchService.Api\\PolicySearchService.Api.vbproj|solutionrelative:policysearchservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7231F633-5629-45D3-A47C-E05DF8192A44}|PolicyService.Api\\PolicyService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\policyservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7231F633-5629-45D3-A47C-E05DF8192A44}|PolicyService.Api\\PolicyService.Api.vbproj|solutionrelative:policyservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6744F16-0F44-41EF-ACB1-8AD5DDB9ACAC}|PricingService.Api\\PricingService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\pricingservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C6744F16-0F44-41EF-ACB1-8AD5DDB9ACAC}|PricingService.Api\\PricingService.Api.vbproj|solutionrelative:pricingservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57D6BC4-B13C-4CC7-A621-EEC262D44C8D}|ChatService.Api\\ChatService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\chatservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{A57D6BC4-B13C-4CC7-A621-EEC262D44C8D}|ChatService.Api\\ChatService.Api.vbproj|solutionrelative:chatservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCC5A9B9-E60F-40A4-9234-F65B3EBB6313}|AuthService.Api\\AuthService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\authservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BCC5A9B9-E60F-40A4-9234-F65B3EBB6313}|AuthService.Api\\AuthService.Api.vbproj|solutionrelative:authservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA7B02E1-6F37-4B87-9459-D3C4C74F0718}|ProductService.Test\\ProductService.Test.csproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\productservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA7B02E1-6F37-4B87-9459-D3C4C74F0718}|ProductService.Test\\ProductService.Test.csproj|solutionrelative:productservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A220C60-F111-45B5-BB13-15117EB289B5}|ProductService.Api\\ProductService.Api.vbproj|c:\\users\\chooc\\source\\repos\\insurancemicroservices\\productservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3A220C60-F111-45B5-BB13-15117EB289B5}|ProductService.Api\\ProductService.Api.vbproj|solutionrelative:productservice.api\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\DocumentService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "DocumentService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\DocumentService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "DocumentService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:31:01.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "PaymentService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "PaymentService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:30:03.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicySearchService.Test\\Class1.vb",
+              "RelativeDocumentMoniker": "PolicySearchService.Test\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicySearchService.Test\\Class1.vb",
+              "RelativeToolTip": "PolicySearchService.Test\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:29:43.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicyService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "PolicyService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicyService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "PolicyService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:29:13.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PricingService.Test\\Class1.vb",
+              "RelativeDocumentMoniker": "PricingService.Test\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PricingService.Test\\Class1.vb",
+              "RelativeToolTip": "PricingService.Test\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:28:39.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ChatService.Test\\Class1.vb",
+              "RelativeDocumentMoniker": "ChatService.Test\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ChatService.Test\\Class1.vb",
+              "RelativeToolTip": "ChatService.Test\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:28:07.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\AuthService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "AuthService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\AuthService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "AuthService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:27:12.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\DocumentService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "DocumentService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\DocumentService.Api\\Class1.vb",
+              "RelativeToolTip": "DocumentService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:22:52.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PaymentService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "PaymentService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PaymentService.Api\\Class1.vb",
+              "RelativeToolTip": "PaymentService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:21:55.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicySearchService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "PolicySearchService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicySearchService.Api\\Class1.vb",
+              "RelativeToolTip": "PolicySearchService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:21:36.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicyService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "PolicyService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PolicyService.Api\\Class1.vb",
+              "RelativeToolTip": "PolicyService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:21:08.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PricingService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "PricingService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\PricingService.Api\\Class1.vb",
+              "RelativeToolTip": "PricingService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:20:49.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ChatService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "ChatService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ChatService.Api\\Class1.vb",
+              "RelativeToolTip": "ChatService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:20:19.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\AuthService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "AuthService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\AuthService.Api\\Class1.vb",
+              "RelativeToolTip": "AuthService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T03:19:44.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ProductService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ProductService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ProductService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "ProductService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:08:53.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ProductService.Api\\Class1.vb",
+              "RelativeDocumentMoniker": "ProductService.Api\\Class1.vb",
+              "ToolTip": "C:\\Users\\chooc\\source\\repos\\InsuranceMicroservices\\ProductService.Api\\Class1.vb",
+              "RelativeToolTip": "ProductService.Api\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-15T02:48:17.284Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@PricingService.Impl_HostAddress = http://localhost:5016
+
+GET {{PricingService.Impl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

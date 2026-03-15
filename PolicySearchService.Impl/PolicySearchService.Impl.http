@@ -1,0 +1,6 @@
+@PolicySearchService.Impl_HostAddress = http://localhost:5014
+
+GET {{PolicySearchService.Impl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

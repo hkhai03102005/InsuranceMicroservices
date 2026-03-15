@@ -1,0 +1,6 @@
+@PaymentService.Impl_HostAddress = http://localhost:5276
+
+GET {{PaymentService.Impl_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
